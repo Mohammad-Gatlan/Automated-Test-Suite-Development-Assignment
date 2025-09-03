@@ -1,0 +1,14 @@
+{
+  "name": "sauce-demo-tests",
+  "version": "1.0.0",
+  "description": "Automated QA test suite for Sauce Labs demo site using Playwright + TypeScript",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "typescript": "^5.4.0"
+  }
+}
