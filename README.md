@@ -6,6 +6,7 @@ It automatically logs in, selects **3 random products**, and completes the **che
 ---
 
 ## ✅ What this covers
+
 - Login with valid credentials (`standard_user` / `secret_sauce`)
 - Add **3 random items** to the cart (and verify names)
 - Complete checkout with sample user data
@@ -15,6 +16,7 @@ It automatically logs in, selects **3 random products**, and completes the **che
 ---
 
 ## 🧰 Prerequisites
+
 - **Node.js** LTS (v18 or v20) → https://nodejs.org
 - (Optional) **Git** → https://git-scm.com
 - A code editor like **VS Code** → https://code.visualstudio.com
@@ -22,29 +24,49 @@ It automatically logs in, selects **3 random products**, and completes the **che
 ---
 
 ## 🚀 How to run (step‑by‑step)
-1) **Download** this project (or clone it with Git)
-2) Open a terminal in the project folder
-3) Install dependencies:
+
+1. **Download** this project (or clone it with Git)
+2. Open a terminal in the project folder
+3. Install dependencies:
+
 ```bash
 npm install
 ```
-4) Install Playwright browsers (one-time setup):
+
+4. Install Playwright browsers (one-time setup):
+
 ```bash
 npx playwright install
 ```
-5) Run the tests:
+
+5. Run the tests:
+
 ```bash
 npm test
 ```
-6) View the HTML report:
+
+6. View the HTML report:
+
 ```bash
 npm run report
 ```
+
 (If it doesn't auto-open, Playwright prints the report path in the terminal.)
 
 ---
 
+
+🔍 Debugging / Watching the Test
+
+By default, tests run in headless mode (no browser UI).
+
+If you want to see the browser while the test runs:
+
+npx playwright test -g "Complete checkout flow" --project=chromium --headed
+
+---
 ## 📁 Project structure
+
 ```
 sauce-demo-tests/
 ├── tests/
@@ -58,13 +80,17 @@ sauce-demo-tests/
 ---
 
 ## 🧪 Notes & tips
+
 - Tests run **headless** by default; switch to headed by changing `use.headless` in `playwright.config.ts`.
 - Random item selection is **order-insensitive**; we compare sets of names between product page and cart.
 - You can filter tests by name:
+
 ```bash
 npx playwright test -g "checkout flow"
 ```
+
 - To record a new script:
+
 ```bash
 npx playwright codegen https://www.saucedemo.com/
 ```
@@ -72,6 +98,7 @@ npx playwright codegen https://www.saucedemo.com/
 ---
 
 ## 🔼 Push to GitHub (optional)
+
 ```bash
 git init
 git add .
